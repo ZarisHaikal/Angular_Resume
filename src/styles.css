@@ -201,7 +201,7 @@ body {
 .avatar-wrapper {
   flex-shrink: 0;
   width: 112px;
-  height: 112px;
+  height: 140px;
 }
 
 .avatar-svg, .avatar-img {
@@ -219,13 +219,16 @@ body {
 }
 
 .profile-avatar {
-  width: 112px;
-  height: 112px;
-  border-radius: 8px;
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 10px;
   object-fit: cover;
-  object-position: center 15%;
+  object-position: center top;
   flex-shrink: 0;
+  background-color: #ffffff;
   border: 3px solid var(--primary-soft);
+  box-shadow: var(--shadow-sm);
 }
 
 .profile-intro h1 {
@@ -908,7 +911,7 @@ a.contact-value:hover {
   .avatar-wrapper,
   .profile-avatar {
     width: 72px !important;
-    height: 72px !important;
+    height: 90px !important;
   }
 
   .card {
